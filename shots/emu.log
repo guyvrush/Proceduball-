@@ -1,0 +1,7 @@
+qt.multimedia.symbolsresolver: Couldn't load pipewire-0.3 library
+qt.multimedia.symbolsresolver: Couldn't resolve pipewire-0.3 symbols
+QPixmap::scaled: Pixmap is a null pixmap
+The X11 connection broke: I/O error (code 1)
+XIO:  fatal IO error 4 (Interrupted system call) on X server ":99"
+      after 4697 requests (410 known processed) with 0 events remaining.
+Unhandled SIGSEGV at rip 0x00006369b2a17d8f

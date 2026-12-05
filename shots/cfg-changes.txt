@@ -1,0 +1,6 @@
+336:async_presentation=false
+337:async_presentation\default=false
+354:graphics_api=@Variant(\0\0\0\x81\0\0\0\0\0\0\0\x2)
+355:graphics_api\default=false
+386:use_vsync=false
+387:use_vsync\default=false

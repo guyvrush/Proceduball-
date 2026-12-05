@@ -1,0 +1,332 @@
+[   0.034830] Network <Debug> network/network.cpp:Init:23: initialized OK
+[   0.065388] Input <Error> input_common/gcadapter/gc_adapter.cpp:Adapter:38: libusb could not be initialized. failed with error = -99
+[   0.075284] Input <Info> input_common/udp/client.cpp:StartCommunication:206: Starting communication with UDP input server on 127.0.0.1:26760
+[   0.075441] Service.CFG <Debug> core/hle/service/cfg/cfg.cpp:LoadConfigNANDSaveFile:968: Loading config file from NAND
+[   0.075465] Service.FS <Debug> core/file_sys/savedata_archive.cpp:OpenFile:41: called path=[Char: /config] mode=1
+[   0.075539] Service.CFG <Info> core/hle/service/cfg/cfg.cpp:GetMacAddress:1110: Cannot open mac address file for read, generating a new one
+[   0.075580] Service.CFG <Error> core/hle/service/cfg/cfg.cpp:SaveMacAddress:1134: Cannot open mac address file for write
+[   0.090793] Frontend <Debug> citra_qt/citra_qt.cpp:InitializeHotkeys:880: Initializing hotkeys
+[   0.093052] Frontend <Info> citra_qt/citra_qt.cpp:GMainWindow:472: Azahar Version: 2127.1 | HEAD-b354888
+[   0.093064] Frontend <Info> citra_qt/citra_qt.cpp:GMainWindow:477: Build Variant: N/A
+[   0.093065] Frontend <Info> citra_qt/citra_qt.cpp:GMainWindow:492: Host CPU: AMD EPYC 7763 64-Core Processor                 | AVX2 | FMA
+[   0.093089] Frontend <Info> citra_qt/citra_qt.cpp:GMainWindow:494: Host OS: Ubuntu 26.04.1 LTS
+[   0.093107] Frontend <Info> citra_qt/citra_qt.cpp:GMainWindow:497: Host RAM: 15.61 GiB
+[   0.093108] Frontend <Info> citra_qt/citra_qt.cpp:GMainWindow:498: Host Swap: 3.00 GiB
+[   0.141609] Render.Vulkan <Debug> video_core/renderer_vulkan/vk_platform.cpp:OpenLibrary:117: Trying Vulkan library: libvulkan.so.1
+[   0.165606] Frontend <Info> citra_qt/citra_qt.cpp:BootGame:1605: Azahar starting...
+[   0.165694] Loader <Debug> core/loader/loader.cpp:GetLoader:181: Loading file /home/runner/work/Proceduball/Proceduball/out/hello.3dsx as 3DSX...
+[   0.165721] Config <Info> common/settings.cpp:LogSettings:88: Azahar Configuration:
+[   0.165726] Config <Info> common/settings.cpp:operator():85: Core_UseCpuJit: true
+[   0.165726] Config <Info> common/settings.cpp:operator():85: Core_UseFastInterp: true
+[   0.165727] Config <Info> common/settings.cpp:operator():85: Core_CPUClockPercentage: 100
+[   0.165727] Config <Info> common/settings.cpp:operator():85: Controller_UseArticController: false
+[   0.165728] Config <Info> common/settings.cpp:operator():85: Renderer_UseGLES: false
+[   0.165728] Config <Info> common/settings.cpp:operator():85: Renderer_GraphicsAPI: Vulkan
+[   0.165729] Config <Info> common/settings.cpp:operator():85: Renderer_AsyncShaders: false
+[   0.165729] Config <Info> common/settings.cpp:operator():85: Renderer_AsyncPresentation: false
+[   0.165730] Config <Info> common/settings.cpp:operator():85: Renderer_SpirvShaderGen: true
+[   0.165730] Config <Info> common/settings.cpp:operator():85: Renderer_DisableSpirvOptimizer: true
+[   0.165730] Config <Info> common/settings.cpp:operator():85: Renderer_Debug: false
+[   0.165731] Config <Info> common/settings.cpp:operator():85: Renderer_PicaDebugging: false
+[   0.165731] Config <Info> common/settings.cpp:operator():85: Renderer_UseHwShader: true
+[   0.165731] Config <Info> common/settings.cpp:operator():85: Renderer_ShadersAccurateMul: true
+[   0.165732] Config <Info> common/settings.cpp:operator():85: Renderer_UseShaderJit: true
+[   0.165732] Config <Info> common/settings.cpp:operator():85: Renderer_UseResolutionFactor: 1
+[   0.165733] Config <Info> common/settings.cpp:operator():85: Renderer_SampleCount: 0
+[   0.165733] Config <Info> common/settings.cpp:operator():85: Renderer_UseIntegerScaling: false
+[   0.165735] Config <Info> common/settings.cpp:operator():85: Renderer_FrameLimit: 100
+[   0.165735] Config <Info> common/settings.cpp:operator():85: Renderer_VSyncNew: false
+[   0.165737] Config <Info> common/settings.cpp:operator():85: Renderer_SkipDuplicateFrames: false
+[   0.165737] Config <Info> common/settings.cpp:operator():85: Renderer_UseLimitFramesAheadOfGPU: false
+[   0.165737] Config <Info> common/settings.cpp:operator():85: Renderer_PostProcessingShader: None (builtin)
+[   0.165738] Config <Info> common/settings.cpp:operator():85: Renderer_FilterMode: true
+[   0.165740] Config <Info> common/settings.cpp:operator():85: Renderer_TextureFilter: None
+[   0.165741] Config <Info> common/settings.cpp:operator():85: Renderer_TextureSampling: GameControlled
+[   0.165741] Config <Info> common/settings.cpp:operator():85: Renderer_DelayGameRenderThreadUs: 0
+[   0.165741] Config <Info> common/settings.cpp:operator():85: Renderer_Simulate3DSGPUTimings: false
+[   0.165742] Config <Info> common/settings.cpp:operator():85: Renderer_DisableRightEyeRender: false
+[   0.165743] Config <Info> common/settings.cpp:operator():85: Stereoscopy_Render3d: 0
+[   0.165743] Config <Info> common/settings.cpp:operator():85: Stereoscopy_Factor3d: 0
+[   0.165744] Config <Info> common/settings.cpp:operator():85: Stereoscopy_Swap_Eyes: false
+[   0.165745] Config <Info> common/settings.cpp:operator():85: Stereoscopy_Render_3d_to_which_display: 0
+[   0.165745] Config <Info> common/settings.cpp:operator():85: Stereoscopy_MonoRenderOption: 0
+[   0.165746] Config <Info> common/settings.cpp:operator():85: Layout_LayoutOption: 0
+[   0.165747] Config <Info> common/settings.cpp:operator():85: Layout_PortraitLayoutOption: 0
+[   0.165748] Config <Info> common/settings.cpp:operator():85: Layout_SecondaryDisplayLayout: 4
+[   0.165748] Config <Info> common/settings.cpp:operator():85: Layout_SwapScreen: false
+[   0.165749] Config <Info> common/settings.cpp:operator():85: Layout_UprightScreen: false
+[   0.165750] Config <Info> common/settings.cpp:operator():85: Layout_ScreenGap: 0
+[   0.165751] Config <Info> common/settings.cpp:operator():85: Layout_LargeScreenProportion: 4
+[   0.165751] Config <Info> common/settings.cpp:operator():85: Layout_SmallScreenPosition: 2
+[   0.165753] Config <Info> common/settings.cpp:operator():85: Utility_DumpTextures: false
+[   0.165753] Config <Info> common/settings.cpp:operator():85: Utility_CustomTextures: false
+[   0.165754] Config <Info> common/settings.cpp:operator():85: Utility_PreloadTextures: false
+[   0.165754] Config <Info> common/settings.cpp:operator():85: Utility_AsyncCustomLoading: true
+[   0.165754] Config <Info> common/settings.cpp:operator():85: Utility_UseDiskShaderCache: true
+[   0.165755] Config <Info> common/settings.cpp:operator():85: Audio_Emulation: HLE
+[   0.165755] Config <Info> common/settings.cpp:operator():85: Audio_OutputType: 1
+[   0.165755] Config <Info> common/settings.cpp:operator():85: Audio_OutputDevice: Auto
+[   0.165756] Config <Info> common/settings.cpp:operator():85: Audio_BypassAudioEffects: false
+[   0.165756] Config <Info> common/settings.cpp:operator():85: Audio_InputType: 0
+[   0.165756] Config <Info> common/settings.cpp:operator():85: Audio_InputDevice: Auto
+[   0.165757] Config <Info> common/settings.cpp:operator():85: Audio_EnableAudioStretching: false
+[   0.165757] Config <Info> common/settings.cpp:operator():85: Audio_EnableRealtime: false
+[   0.165757] Config <Info> common/settings.cpp:operator():85: Camera_OuterRightName: blank
+[   0.165757] Config <Info> common/settings.cpp:operator():85: Camera_OuterRightConfig: 
+[   0.165758] Config <Info> common/settings.cpp:operator():85: Camera_OuterRightFlip: 0
+[   0.165758] Config <Info> common/settings.cpp:operator():85: Camera_InnerName: blank
+[   0.165758] Config <Info> common/settings.cpp:operator():85: Camera_InnerConfig: 
+[   0.165759] Config <Info> common/settings.cpp:operator():85: Camera_InnerFlip: 0
+[   0.165759] Config <Info> common/settings.cpp:operator():85: Camera_OuterLeftName: blank
+[   0.165760] Config <Info> common/settings.cpp:operator():85: Camera_OuterLeftConfig: 
+[   0.165760] Config <Info> common/settings.cpp:operator():85: Camera_OuterLeftFlip: 0
+[   0.165760] Config <Info> common/settings.cpp:operator():85: DataStorage_UseVirtualSd: true
+[   0.165761] Config <Info> common/settings.cpp:operator():85: DataStorage_UseCustomStorage: false
+[   0.165761] Config <Info> common/settings.cpp:operator():85: System_IsNew3ds: true
+[   0.165761] Config <Info> common/settings.cpp:operator():85: System_LLEApplets: true
+[   0.165762] Config <Info> common/settings.cpp:operator():85: System_RegionValue: -1
+[   0.165762] Config <Info> common/settings.cpp:operator():85: System_PluginLoader: false
+[   0.165762] Config <Info> common/settings.cpp:operator():85: System_PluginLoaderAllowed: true
+[   0.165763] Config <Info> common/settings.cpp:operator():85: System_ApplyRegionFreePatch: true
+[   0.165763] Config <Info> common/settings.cpp:operator():85: Debugging_DelayStartForLLEModules: true
+[   0.165763] Config <Info> common/settings.cpp:operator():85: Debugging_DeterministicAsyncOperations: false
+[   0.165764] Config <Info> common/settings.cpp:operator():85: Debugging_UseGdbstub: false
+[   0.165764] Config <Info> common/settings.cpp:operator():85: Debugging_GdbstubPort: 24689
+[   0.165764] Config <Info> common/settings.cpp:operator():85: Debugging_InstantDebugLog: false
+[   0.165764] Config <Info> common/settings.cpp:operator():85: Debugging_ToggleUniqueDataConsoleType: false
+[   0.165765] Config <Info> common/settings.cpp:operator():85: Debugging_EnableExceptionHandler: false
+[   0.177103] Loader <Debug> core/loader/loader.cpp:GetLoader:181: Loading file /home/runner/work/Proceduball/Proceduball/out/hello.3dsx as 3DSX...
+[   0.177116] HW.Memory <Debug> core/core.cpp:Init:611: initialized OK
+[   0.343603] Service.FS <Debug> core/file_sys/archive_sdmc.cpp:ArchiveFactory_SDMC:371: Directory /home/runner/.local/share/azahar-emu/sdmc/ set as SDMC.
+[   0.343640] Common.Filesystem <Debug> common/file_util.cpp:IsDirectory:211: stat failed on /home/runner/.local/share/azahar-emu/sdmc/: No such file or directory
+[   0.343721] Service.FS <Debug> core/hle/service/fs/archive.cpp:RegisterArchiveType:107: Registered archive SDMC with id code 0x00000009
+[   0.343731] Service.FS <Debug> core/file_sys/archive_sdmcwriteonly.cpp:ArchiveFactory_SDMCWriteOnly:60: Directory /home/runner/.local/share/azahar-emu/sdmc/ set as SDMCWriteOnly.
+[   0.343735] Common.Filesystem <Debug> common/file_util.cpp:CreateFullPath:351: path exists /home/runner/.local/share/azahar-emu/sdmc/
+[   0.343737] Service.FS <Debug> core/hle/service/fs/archive.cpp:RegisterArchiveType:107: Registered archive SDMCWriteOnly with id code 0x0000000A
+[   0.343750] Service.FS <Debug> core/file_sys/archive_source_sd_savedata.cpp:ArchiveSource_SDSaveData:41: Directory /home/runner/.local/share/azahar-emu/sdmc/Nintendo 3DS/00000000000000000000000000000000/00000000000000000000000000000000/title/ set as SaveData.
+[   0.343751] Service.FS <Debug> core/hle/service/fs/archive.cpp:RegisterArchiveType:107: Registered archive SaveData with id code 0x00000004
+[   0.343755] Service.FS <Debug> core/hle/service/fs/archive.cpp:RegisterArchiveType:107: Registered archive OtherSaveDataPermitted with id code 0x567890B4
+[   0.343756] Service.FS <Debug> core/hle/service/fs/archive.cpp:RegisterArchiveType:107: Registered archive OtherSaveDataGeneral with id code 0x567890B2
+[   0.343759] Service.FS <Debug> core/file_sys/archive_extsavedata.cpp:ArchiveFactory_ExtSaveData:222: Directory /home/runner/.local/share/azahar-emu/sdmc/Nintendo 3DS/00000000000000000000000000000000/00000000000000000000000000000000/extdata/ set as base for ExtSaveData.
+[   0.343760] Service.FS <Debug> core/hle/service/fs/archive.cpp:RegisterArchiveType:107: Registered archive ExtSaveData with id code 0x00000006
+[   0.343762] Service.FS <Debug> core/file_sys/archive_extsavedata.cpp:ArchiveFactory_ExtSaveData:222: Directory /home/runner/.local/share/azahar-emu/nand/data/00000000000000000000000000000000/extdata/ set as base for ExtSaveData.
+[   0.343762] Service.FS <Debug> core/hle/service/fs/archive.cpp:RegisterArchiveType:107: Registered archive ExtSaveData with id code 0x00000007
+[   0.343764] Service.FS <Debug> core/file_sys/archive_extsavedata.cpp:ArchiveFactory_ExtSaveData:222: Directory /home/runner/.local/share/azahar-emu/sdmc/Nintendo 3DS/00000000000000000000000000000000/00000000000000000000000000000000/extdata/ set as base for ExtSaveData.
+[   0.343765] Service.FS <Debug> core/hle/service/fs/archive.cpp:RegisterArchiveType:107: Registered archive ExtSaveData with id code 0x12345678
+[   0.343768] Service.FS <Debug> core/file_sys/archive_nand.cpp:ArchiveFactory_NAND:374: Directory /home/runner/.local/share/azahar-emu/nand/ set as NAND.
+[   0.343793] Common.Filesystem <Debug> common/file_util.cpp:IsDirectory:211: stat failed on /home/runner/.local/share/azahar-emu/nand/rw/: No such file or directory
+[   0.343837] Service.FS <Debug> core/hle/service/fs/archive.cpp:RegisterArchiveType:107: Registered archive NAND RW with id code 0x1234567D
+[   0.343861] Service.FS <Debug> core/file_sys/archive_nand.cpp:ArchiveFactory_NAND:374: Directory /home/runner/.local/share/azahar-emu/nand/ set as NAND.
+[   0.343891] Common.Filesystem <Debug> common/file_util.cpp:IsDirectory:211: stat failed on /home/runner/.local/share/azahar-emu/nand/ro/: No such file or directory
+[   0.343936] Service.FS <Debug> core/hle/service/fs/archive.cpp:RegisterArchiveType:107: Registered archive NAND RO with id code 0x1234567E
+[   0.343944] Service.FS <Debug> core/file_sys/archive_nand.cpp:ArchiveFactory_NAND:374: Directory /home/runner/.local/share/azahar-emu/nand/ set as NAND.
+[   0.343951] Common.Filesystem <Debug> common/file_util.cpp:CreateFullPath:351: path exists /home/runner/.local/share/azahar-emu/nand/ro/
+[   0.343953] Service.FS <Debug> core/hle/service/fs/archive.cpp:RegisterArchiveType:107: Registered archive NAND RO W with id code 0x1234567F
+[   0.343954] Service.FS <Debug> core/hle/service/fs/archive.cpp:RegisterArchiveType:107: Registered archive NCCH with id code 0x2345678A
+[   0.343956] Service.FS <Debug> core/hle/service/fs/archive.cpp:RegisterArchiveType:107: Registered archive SystemSaveData with id code 0x00000008
+[   0.343967] Service.FS <Debug> core/hle/service/fs/archive.cpp:RegisterArchiveType:107: Registered archive SelfNCCH with id code 0x00000003
+[   0.344009] Common.Filesystem <Debug> common/file_util.cpp:IsDirectory:211: stat failed on /home/runner/.local/share/azahar-emu/sysdata/: No such file or directory
+[   0.344388] Common.Filesystem <Debug> common/file_util.cpp:IsDirectory:211: stat failed on /home/runner/.local/share/azahar-emu/nand//dbs/: No such file or directory
+[   0.344440] Common.Filesystem <Debug> common/file_util.cpp:IsDirectory:211: stat failed on /home/runner/.local/share/azahar-emu/nand//dbs/ticket.db/: No such file or directory
+[   0.344509] Common.Filesystem <Debug> common/file_util.cpp:IsDirectory:211: stat failed on /home/runner/.local/share/azahar-emu/nand//dbs/certs.db/: No such file or directory
+[   0.344596] Common.Filesystem <Debug> common/file_util.cpp:CreateFullPath:351: path exists /home/runner/.local/share/azahar-emu/nand//dbs/certs.db/
+[   0.344662] Common.Filesystem <Debug> common/file_util.cpp:CreateFullPath:351: path exists /home/runner/.local/share/azahar-emu/nand//dbs/certs.db/
+[   0.344768] Common.Filesystem <Debug> common/file_util.cpp:IsDirectory:211: stat failed on /home/runner/.local/share/azahar-emu/nand/data/00000000000000000000000000000000/sysdata/00010026/: No such file or directory
+[   0.344824] Common.Filesystem <Debug> common/file_util.cpp:IsDirectory:211: stat failed on /home/runner/.local/share/azahar-emu/nand/data/00000000000000000000000000000000/sysdata/00010026/00000000/: No such file or directory
+[   0.344920] Service.FS <Debug> core/file_sys/savedata_archive.cpp:OpenFile:41: called path=[Char: /eventlog.dat] mode=6
+[   0.345123] Service.FS <Debug> core/file_sys/savedata_archive.cpp:OpenFile:41: called path=[Char: /CEC/MBoxList____] mode=6
+[   0.345198] Service.CFG <Debug> core/hle/service/cfg/cfg.cpp:LoadConfigNANDSaveFile:968: Loading config file from NAND
+[   0.345214] Service.FS <Debug> core/file_sys/savedata_archive.cpp:OpenFile:41: called path=[Char: /config] mode=1
+[   0.345280] Service.CFG <Info> core/hle/service/cfg/cfg.cpp:GetMacAddress:1110: Cannot open mac address file for read, generating a new one
+[   0.347867] Common <Debug> common/param_package.cpp:Get:75: key up_left not found
+[   0.347878] Common <Debug> common/param_package.cpp:Get:75: key up_right not found
+[   0.347880] Common <Debug> common/param_package.cpp:Get:75: key down_left not found
+[   0.347882] Common <Debug> common/param_package.cpp:Get:75: key down_right not found
+[   0.347936] Common.Filesystem <Debug> common/file_util.cpp:IsDirectory:211: stat failed on /home/runner/.local/share/azahar-emu/nand/data/00000000000000000000000000000000/sysdata/00010035/: No such file or directory
+[   0.347979] Common.Filesystem <Debug> common/file_util.cpp:IsDirectory:211: stat failed on /home/runner/.local/share/azahar-emu/nand/data/00000000000000000000000000000000/sysdata/00010035/00000000/: No such file or directory
+[   0.348011] Service.FS <Debug> core/file_sys/savedata_archive.cpp:OpenFile:41: called path=[Char: /news.db] mode=1
+[   0.348024] Service.FS <Error> core/file_sys/savedata_archive.cpp:OpenFile:76: Non-existing file /home/runner/.local/share/azahar-emu/nand/data/00000000000000000000000000000000/sysdata/00010035/00000000/news.db can't be open without mode create.
+[   0.348028] Service.FS <Debug> core/file_sys/savedata_archive.cpp:OpenFile:41: called path=[Char: /news.db] mode=6
+[   0.348713] Service.CFG <Debug> core/hle/service/cfg/cfg.cpp:LoadConfigNANDSaveFile:968: Loading config file from NAND
+[   0.348725] Service.FS <Debug> core/file_sys/savedata_archive.cpp:OpenFile:41: called path=[Char: /config] mode=1
+[   0.348778] Service.FS <Debug> core/file_sys/archive_extsavedata.cpp:ArchiveFactory_ExtSaveData:222: Directory /home/runner/.local/share/azahar-emu/nand/data/00000000000000000000000000000000/extdata/ set as base for ExtSaveData.
+[   0.348789] Service.FS <Debug> core/file_sys/archive_extsavedata.cpp:ArchiveFactory_ExtSaveData:222: Directory /home/runner/.local/share/azahar-emu/nand/data/00000000000000000000000000000000/extdata/ set as base for ExtSaveData.
+[   0.348813] Common.Filesystem <Debug> common/file_util.cpp:IsDirectory:211: stat failed on /home/runner/.local/share/azahar-emu/nand/data/00000000000000000000000000000000/extdata/: No such file or directory
+[   0.348879] Common.Filesystem <Debug> common/file_util.cpp:IsDirectory:211: stat failed on /home/runner/.local/share/azahar-emu/nand/data/00000000000000000000000000000000/extdata/00048000/: No such file or directory
+[   0.348914] Common.Filesystem <Debug> common/file_util.cpp:IsDirectory:211: stat failed on /home/runner/.local/share/azahar-emu/nand/data/00000000000000000000000000000000/extdata/00048000/F000000B/: No such file or directory
+[   0.348943] Common.Filesystem <Debug> common/file_util.cpp:IsDirectory:211: stat failed on /home/runner/.local/share/azahar-emu/nand/data/00000000000000000000000000000000/extdata/00048000/F000000B/user/: No such file or directory
+[   0.348993] Common.Filesystem <Debug> common/file_util.cpp:IsDirectory:211: stat failed on /home/runner/.local/share/azahar-emu/nand/data/00000000000000000000000000000000/extdata/00048000/F000000B/boss/: No such file or directory
+[   0.349087] Service.FS <Debug> core/file_sys/archive_extsavedata.cpp:OpenFile:113: called path=[Char: /gamecoin.dat] mode=2
+[   0.349197] Service.FS <Debug> core/file_sys/archive_ncch.cpp:OpenFile:173: Full Path: [Binary: 00000000000000000000000000000000636b0062]. Category: 0x4001B. Path: 0x10002.
+[   0.349202] Service.HTTP <Error> core/hle/service/http/http_c.cpp:DecryptClCertA:2312: ClCertA file missing, using default
+[   0.349218] Service <Debug> core/hle/service/service.cpp:Init:261: initialized OK
+[   0.362330] Render.Vulkan <Debug> video_core/renderer_vulkan/vk_platform.cpp:OpenLibrary:117: Trying Vulkan library: libvulkan.so.1
+[   0.388244] Render.Vulkan <Info> video_core/renderer_vulkan/vk_instance.cpp:operator():432: Enabling extension: VK_KHR_swapchain
+[   0.388251] Render.Vulkan <Info> video_core/renderer_vulkan/vk_instance.cpp:operator():432: Enabling extension: VK_KHR_image_format_list
+[   0.388252] Render.Vulkan <Info> video_core/renderer_vulkan/vk_instance.cpp:operator():432: Enabling extension: VK_KHR_create_renderpass2
+[   0.388252] Render.Vulkan <Info> video_core/renderer_vulkan/vk_instance.cpp:operator():432: Enabling extension: VK_KHR_depth_stencil_resolve
+[   0.388253] Render.Vulkan <Info> video_core/renderer_vulkan/vk_instance.cpp:operator():432: Enabling extension: VK_EXT_shader_stencil_export
+[   0.388254] Render.Vulkan <Info> video_core/renderer_vulkan/vk_instance.cpp:operator():432: Enabling extension: VK_EXT_external_memory_host
+[   0.388254] Render.Vulkan <Info> video_core/renderer_vulkan/vk_instance.cpp:operator():432: Enabling extension: VK_EXT_tooling_info
+[   0.388255] Render.Vulkan <Info> video_core/renderer_vulkan/vk_instance.cpp:operator():432: Enabling extension: VK_KHR_timeline_semaphore
+[   0.388256] Render.Vulkan <Warning> video_core/renderer_vulkan/vk_instance.cpp:operator():441: Extension VK_KHR_portability_subset unavailable.
+[   0.388256] Render.Vulkan <Info> video_core/renderer_vulkan/vk_instance.cpp:operator():432: Enabling extension: VK_EXT_extended_dynamic_state
+[   0.388257] Render.Vulkan <Info> video_core/renderer_vulkan/vk_instance.cpp:operator():432: Enabling extension: VK_EXT_custom_border_color
+[   0.388257] Render.Vulkan <Info> video_core/renderer_vulkan/vk_instance.cpp:operator():432: Enabling extension: VK_EXT_index_type_uint8
+[   0.388258] Render.Vulkan <Info> video_core/renderer_vulkan/vk_instance.cpp:operator():432: Enabling extension: VK_EXT_robustness2
+[   0.388259] Render.Vulkan <Info> video_core/renderer_vulkan/vk_instance.cpp:operator():432: Enabling extension: VK_EXT_fragment_shader_interlock
+[   0.388259] Render.Vulkan <Info> video_core/renderer_vulkan/vk_instance.cpp:operator():432: Enabling extension: VK_EXT_pipeline_creation_cache_control
+[   0.388260] Render.Vulkan <Warning> video_core/renderer_vulkan/vk_instance.cpp:operator():441: Extension VK_KHR_fragment_shader_barycentric unavailable.
+[   0.440260] Render.Vulkan <Warning> video_core/renderer_vulkan/vk_instance.cpp:CreateFormatTable:303: Format B8G8R8Unorm unsupported, falling back unconditionally to R8G8B8A8Unorm
+[   0.440290] Render.Vulkan <Info> video_core/renderer_vulkan/vk_instance.cpp:CollectToolingInfo:705: VK_DRIVER: llvmpipe 26.2.4
+[   0.440294] Render.Vulkan <Info> video_core/renderer_vulkan/vk_instance.cpp:CollectToolingInfo:706: VK_DEVICE: llvmpipe (LLVM 22.1.2, 256 bits)
+[   0.440295] Render.Vulkan <Info> video_core/renderer_vulkan/vk_instance.cpp:CollectToolingInfo:707: VK_VERSION: 1.4.354
+[   0.440402] Render.Vulkan <Warning> video_core/renderer_vulkan/renderer_vulkan.cpp:IsLowRefreshRate:97: Detected refresh rate lower than the emulated 3DS screen: 0hz. FIFO will be disabled
+[   0.441547] Render.Vulkan <Info> video_core/renderer_vulkan/vk_stream_buffer.cpp:CreateBuffers:240: Created Stream buffer with size 128 KiB (flags { DeviceLocal | HostVisible | HostCoherent | HostCached })
+[   0.546898] Render.Vulkan <Info> video_core/renderer_vulkan/vk_stream_buffer.cpp:CreateBuffers:240: Created Upload buffer with size 524288 KiB (flags { DeviceLocal | HostVisible | HostCoherent | HostCached })
+[   0.546945] Render.Vulkan <Info> video_core/renderer_vulkan/vk_stream_buffer.cpp:CreateBuffers:240: Created Download buffer with size 16384 KiB (flags { DeviceLocal | HostVisible | HostCoherent | HostCached })
+[   0.674866] Render.Vulkan <Info> video_core/renderer_vulkan/vk_stream_buffer.cpp:CreateBuffers:240: Created Stream buffer with size 65536 KiB (flags { DeviceLocal | HostVisible | HostCoherent | HostCached })
+[   0.674909] Render.Vulkan <Info> video_core/renderer_vulkan/vk_stream_buffer.cpp:CreateBuffers:240: Created Stream buffer with size 8192 KiB (flags { DeviceLocal | HostVisible | HostCoherent | HostCached })
+[   0.674946] Render.Vulkan <Info> video_core/renderer_vulkan/vk_stream_buffer.cpp:CreateBuffers:240: Created Stream buffer with size 2048 KiB (flags { DeviceLocal | HostVisible | HostCoherent | HostCached })
+[   0.674994] Render.Vulkan <Info> video_core/renderer_vulkan/vk_stream_buffer.cpp:CreateBuffers:240: Created Stream buffer with size 2048 KiB (flags { DeviceLocal | HostVisible | HostCoherent | HostCached })
+[   0.681472] Render.Vulkan <Warning> video_core/renderer_vulkan/renderer_vulkan.cpp:IsLowRefreshRate:97: Detected refresh rate lower than the emulated 3DS screen: 0hz. FIFO will be disabled
+[   0.682119] Core <Debug> core/core.cpp:Init:698: Initialized OK
+[   0.682203] Service.AM <Debug> core/hle/service/am/am.cpp:ScanForTicketsImpl:1927: Starting ticket scan
+[   0.682249] Service.AM <Debug> core/hle/service/am/am.cpp:ScanForTicketsImpl:1964: Finished ticket scan
+[   0.682256] Service.AM <Debug> core/hle/service/am/am.cpp:ScanForTitlesImpl:1986: Starting title scan for media_type=0
+[   0.682261] Service.AM <Debug> core/hle/service/am/am.cpp:ScanForTitlesImpl:2049: Finished title scan for media_type=0
+[   0.682262] Service.AM <Debug> core/hle/service/am/am.cpp:ScanForTitlesImpl:1986: Starting title scan for media_type=1
+[   0.682271] Service.AM <Debug> core/hle/service/am/am.cpp:ScanForTitlesImpl:2049: Finished title scan for media_type=1
+[   0.682276] Service.AM <Debug> core/hle/service/am/am.cpp:ScanForTitlesImpl:1986: Starting title scan for media_type=2
+[   0.682276] Service.AM <Debug> core/hle/service/am/am.cpp:ScanForTitlesImpl:2049: Finished title scan for media_type=2
+[   0.683076] Loader <Debug> core/loader/3dsx.cpp:Load3DSXFile:246: code size:   0X29A000
+[   0.683084] Loader <Debug> core/loader/3dsx.cpp:Load3DSXFile:247: rodata size: 0XA8000
+[   0.683085] Loader <Debug> core/loader/3dsx.cpp:Load3DSXFile:249: data size:   0XC1000 (including 0XBD16C of bss)
+[   0.706201] HW.Memory <Debug> core/memory.cpp:MapPages:514: Mapping 0x0 onto 00000000-40000000
+[   0.706991] Kernel <Debug> core/hle/kernel/process.cpp:HeapAllocate:307: Allocate heap target=00100000, size=0029A000
+[   0.707002] Kernel <Debug> core/hle/kernel/process.cpp:HeapAllocate:334: Allocated FCRAM region lower=07966000, upper=07C00000
+[   0.707148] HW.Memory <Debug> core/memory.cpp:MapPages:514: Mapping 0x762b8f965010 onto 00100000-0039A000
+[   0.707165] HW.Memory <Debug> core/memory.cpp:MapPages:514: Mapping 0x762b8f965010 onto 00100000-0039A000
+[   0.707367] Kernel <Debug> core/hle/kernel/process.cpp:HeapAllocate:307: Allocate heap target=0039A000, size=000A8000
+[   0.707376] Kernel <Debug> core/hle/kernel/process.cpp:HeapAllocate:334: Allocated FCRAM region lower=078BE000, upper=07966000
+[   0.707412] HW.Memory <Debug> core/memory.cpp:MapPages:514: Mapping 0x762b8f8bd010 onto 0039A000-00442000
+[   0.707424] HW.Memory <Debug> core/memory.cpp:MapPages:514: Mapping 0x762b8f8bd010 onto 0039A000-00442000
+[   0.707477] Kernel <Debug> core/hle/kernel/process.cpp:HeapAllocate:307: Allocate heap target=00442000, size=000C1000
+[   0.707485] Kernel <Debug> core/hle/kernel/process.cpp:HeapAllocate:334: Allocated FCRAM region lower=077FD000, upper=078BE000
+[   0.707527] HW.Memory <Debug> core/memory.cpp:MapPages:514: Mapping 0x762b8f7fc010 onto 00442000-00503000
+[   0.707537] HW.Memory <Debug> core/memory.cpp:MapPages:514: Mapping 0x762b8f7fc010 onto 00442000-00503000
+[   0.707588] Kernel <Debug> core/hle/kernel/process.cpp:HeapAllocate:307: Allocate heap target=0FFFC000, size=00004000
+[   0.707596] Kernel <Debug> core/hle/kernel/process.cpp:HeapAllocate:334: Allocated FCRAM region lower=077F9000, upper=077FD000
+[   0.707598] HW.Memory <Debug> core/memory.cpp:MapPages:514: Mapping 0x762b8f7f8010 onto 0FFFC000-10000000
+[   0.707599] HW.Memory <Debug> core/memory.cpp:MapPages:514: Mapping 0x762b8f7f8010 onto 0FFFC000-10000000
+[   0.707602] HW.Memory <Debug> core/memory.cpp:MapPages:514: Mapping 0x6486e6c59f88 onto 1FF80000-1FF81000
+[   0.707603] HW.Memory <Debug> core/memory.cpp:MapPages:514: Mapping 0x6486e6c59f88 onto 1FF80000-1FF81000
+[   0.707604] HW.Memory <Debug> core/memory.cpp:MapPages:514: Mapping 0x6486e6c55a40 onto 1FF81000-1FF82000
+[   0.707605] HW.Memory <Debug> core/memory.cpp:MapPages:514: Mapping 0x6486e6c55a40 onto 1FF81000-1FF82000
+[   0.707608] HW.Memory <Debug> core/memory.cpp:MapPages:514: Mapping 0x6486e700dd80 onto 1FF50000-1FF58000
+[   0.707609] HW.Memory <Debug> core/memory.cpp:MapPages:514: Mapping 0x6486e700dd80 onto 1FF50000-1FF58000
+[   0.707611] HW.Memory <Debug> core/memory.cpp:MapPages:514: Mapping 0x6486e702dd80 onto 1FF70000-1FF78000
+[   0.707612] HW.Memory <Debug> core/memory.cpp:MapPages:514: Mapping 0x6486e702dd80 onto 1FF70000-1FF78000
+[   0.707616] HW.Memory <Debug> core/memory.cpp:MapPages:514: Mapping 0x762bec318010 onto 1F000000-1F600000
+[   0.707635] HW.Memory <Debug> core/memory.cpp:MapPages:514: Mapping 0x762bec318010 onto 1F000000-1F600000
+[   0.707665] Kernel <Debug> core/hle/kernel/vm_manager.cpp:LogLayout:241: 00000000 - 00100000  size:   100000 --- Free
+[   0.707672] Kernel <Debug> core/hle/kernel/vm_manager.cpp:LogLayout:241: 00100000 - 0039A000  size:   29A000 R-X Code
+[   0.707673] Kernel <Debug> core/hle/kernel/vm_manager.cpp:LogLayout:241: 0039A000 - 00442000  size:    A8000 R-- Code
+[   0.707674] Kernel <Debug> core/hle/kernel/vm_manager.cpp:LogLayout:241: 00442000 - 00503000  size:    C1000 RW- Private
+[   0.707675] Kernel <Debug> core/hle/kernel/vm_manager.cpp:LogLayout:241: 00503000 - 0FFFC000  size:  FAF9000 --- Free
+[   0.707676] Kernel <Debug> core/hle/kernel/vm_manager.cpp:LogLayout:241: 0FFFC000 - 10000000  size:     4000 RW- Locked
+[   0.707677] Kernel <Debug> core/hle/kernel/vm_manager.cpp:LogLayout:241: 10000000 - 1F000000  size:  F000000 --- Free
+[   0.707679] Kernel <Debug> core/hle/kernel/vm_manager.cpp:LogLayout:241: 1F000000 - 1F600000  size:   600000 RW- IO
+[   0.707679] Kernel <Debug> core/hle/kernel/vm_manager.cpp:LogLayout:241: 1F600000 - 1FF50000  size:   950000 --- Free
+[   0.707680] Kernel <Debug> core/hle/kernel/vm_manager.cpp:LogLayout:241: 1FF50000 - 1FF58000  size:     8000 R-- IO
+[   0.707681] Kernel <Debug> core/hle/kernel/vm_manager.cpp:LogLayout:241: 1FF58000 - 1FF70000  size:    18000 --- Free
+[   0.707684] Kernel <Debug> core/hle/kernel/vm_manager.cpp:LogLayout:241: 1FF70000 - 1FF78000  size:     8000 R-- IO
+[   0.707684] Kernel <Debug> core/hle/kernel/vm_manager.cpp:LogLayout:241: 1FF78000 - 1FF80000  size:     8000 --- Free
+[   0.707687] Kernel <Debug> core/hle/kernel/vm_manager.cpp:LogLayout:241: 1FF80000 - 1FF81000  size:     1000 R-- Shared
+[   0.707696] Kernel <Debug> core/hle/kernel/vm_manager.cpp:LogLayout:241: 1FF81000 - 1FF82000  size:     1000 R-- Shared
+[   0.707697] Kernel <Debug> core/hle/kernel/vm_manager.cpp:LogLayout:241: 1FF82000 - 40000000  size: 2007E000 --- Free
+[   0.707701] Kernel <Debug> core/hle/kernel/process.cpp:AllocateThreadLocalStorage:476: Allocating new TLS page in slot 0
+[   0.707704] HW.Memory <Debug> core/memory.cpp:MapPages:514: Mapping 0x762b96002010 onto 1FF82000-1FF83000
+[   0.707713] Kernel <Debug> core/hle/kernel/process.cpp:AllocateThreadLocalStorage:503: Allocated TLS page at addr=1FF82000
+[   0.707716] Service.FS <Warning> core/file_sys/archive_selfncch.cpp:Register:255: Could not read program id when registering with SelfNCCH, this might be a 3dsx file
+[   0.707718] Service.FS <Debug> core/file_sys/archive_selfncch.cpp:Register:259: Registering program 0000000000000000 with the SelfNCCH archive factory
+[   0.707730] Loader <Debug> core/loader/3dsx.cpp:ReadRomFS:332: RomFS offset:           0X00353C38
+[   0.707737] Loader <Debug> core/loader/3dsx.cpp:ReadRomFS:333: RomFS size:             0X00003CE0
+[   0.720981] Core <Error> core/core.cpp:Load:525: Failed to find title id for ROM (Error 0)
+[   0.720994] Core.Cheats <Info> core/cheats/cheats.cpp:LoadCheatFile:92: Attempting to load cheats file: /home/runner/.local/share/azahar-emu/cheats/0000000000000000.txt
+[   0.721013] Common.Filesystem <Debug> common/file_util.cpp:IsDirectory:211: stat failed on /home/runner/.local/share/azahar-emu/cheats/: No such file or directory
+[   0.721080] Core.Cheats <Info> core/cheats/gateway_cheat.cpp:LoadFile:491: GatewayCheat::LoadFile failed, file doesn't exist: /home/runner/.local/share/azahar-emu/cheats/0000000000000000.txt
+[   0.722525] Common.Filesystem <Debug> common/file_util.cpp:CreateDir:337: mkdir failed on /home/runner/.local/share/azahar-emu/shaders/: already exists
+[   0.722535] Common.Filesystem <Debug> common/file_util.cpp:CreateDir:337: mkdir failed on /home/runner/.local/share/azahar-emu/shaders/vulkan/: already exists
+[   0.722538] Common.Filesystem <Debug> common/file_util.cpp:CreateDir:337: mkdir failed on /home/runner/.local/share/azahar-emu/shaders/vulkan/pipeline/: already exists
+[   0.722546] Common.Filesystem <Debug> common/file_util.cpp:CreateDir:337: mkdir failed on /home/runner/.local/share/azahar-emu/shaders/vulkan//transferable: already exists
+[   0.722557] Render.Vulkan <Info> video_core/renderer_vulkan/vk_pipeline_cache.cpp:LoadDriverPipelineDiskCache:282: No pipeline cache found for title_id=0000000000000000
+[   0.722780] Render.Vulkan <Info> video_core/renderer_vulkan/vk_shader_disk_cache.cpp:InitVSCache:592: Loading VS disk shader cache for title 0000000000000000
+[   0.722800] Render.Vulkan <Info> video_core/renderer_vulkan/vk_shader_disk_cache.cpp:InitVSCache:597: Missing VS disk shader cache for title 0000000000000000
+[   0.722804] Common.Filesystem <Debug> common/file_util.cpp:Delete:224: /home/runner/.local/share/azahar-emu/shaders/vulkan//transferable/0000000000000000_vs.vkch does not exist
+[   0.722875] Render.Vulkan <Info> video_core/renderer_vulkan/vk_shader_disk_cache.cpp:InitFSCache:903: Loading FS disk shader cache for title 0000000000000000
+[   0.722883] Render.Vulkan <Info> video_core/renderer_vulkan/vk_shader_disk_cache.cpp:InitFSCache:908: Missing FS disk shader cache for title 0000000000000000
+[   0.722886] Common.Filesystem <Debug> common/file_util.cpp:Delete:224: /home/runner/.local/share/azahar-emu/shaders/vulkan//transferable/0000000000000000_fs.vkch does not exist
+[   0.722927] Render.Vulkan <Info> video_core/renderer_vulkan/vk_shader_disk_cache.cpp:InitGSCache:1120: Loading GS disk shader cache for title 0000000000000000
+[   0.722938] Render.Vulkan <Info> video_core/renderer_vulkan/vk_shader_disk_cache.cpp:InitGSCache:1125: Missing GS disk shader cache for title 0000000000000000
+[   0.722941] Common.Filesystem <Debug> common/file_util.cpp:Delete:224: /home/runner/.local/share/azahar-emu/shaders/vulkan//transferable/0000000000000000_gs.vkch does not exist
+[   0.722982] Render.Vulkan <Info> video_core/renderer_vulkan/vk_shader_disk_cache.cpp:InitPLCache:1342: Loading PL disk shader cache for title 0000000000000000
+[   0.722989] Render.Vulkan <Info> video_core/renderer_vulkan/vk_shader_disk_cache.cpp:InitPLCache:1347: Missing PL disk shader cache for title 0000000000000000
+[   0.722991] Common.Filesystem <Debug> common/file_util.cpp:Delete:224: /home/runner/.local/share/azahar-emu/shaders/vulkan//transferable/0000000000000000_pl.vkch does not exist
+[   0.726056] Service.CAM <Info> citra_qt/camera/qt_multimedia_camera.cpp:ResumeCameras:50: Resuming all cameras
+[   0.726651] Frontend <Warning> citra_qt/citra_qt.cpp:HoldWakeLockLinux:1413: Couldn't connect to XDP D-Bus endpoint
+[   0.727063] Frontend <Warning> common/linux/gamemode.cpp:StartGamemode:15: Failed to start gamemode: dlopen failed - libgamemode.so: cannot open shared object file: No such file or directory
+[   0.772582] Kernel <Debug> core/hle/kernel/process.cpp:HeapAllocate:307: Allocate heap target=08000000, size=057F9000
+[   0.772596] Kernel <Debug> core/hle/kernel/process.cpp:HeapAllocate:334: Allocated FCRAM region lower=02000000, upper=077F9000
+[   0.777404] HW.Memory <Debug> core/memory.cpp:MapPages:514: Mapping 0x762b89fff010 onto 08000000-0D7F9000
+[   0.777587] HW.Memory <Debug> core/memory.cpp:MapPages:514: Mapping 0x762b89fff010 onto 08000000-0D7F9000
+[   0.778026] Kernel <Debug> core/hle/kernel/process.cpp:LinearAllocate:381: Allocate linear heap target=00000000, size=02000000
+[   0.779800] HW.Memory <Debug> core/memory.cpp:MapPages:514: Mapping 0x762b87fff010 onto 30000000-32000000
+[   0.779895] HW.Memory <Debug> core/memory.cpp:MapPages:514: Mapping 0x762b87fff010 onto 30000000-32000000
+[   0.780021] Kernel <Debug> core/hle/kernel/process.cpp:LinearAllocate:423: Allocated at target=30000000
+[   0.780429] Service.SRV <Warning> core/hle/service/sm/srv.cpp:RegisterClient:64: (STUBBED) called. Caller PID=11
+[   0.822621] Service.SRV <Debug> core/hle/service/sm/srv.cpp:GetServiceHandle:183: called service=APT:S -> session=217
+[   0.822965] Service.APT <Debug> core/hle/service/apt/apt.cpp:GetLockHandle:377: called applet_attributes=0X00000000
+[   0.823304] Service.SRV <Debug> core/hle/service/sm/srv.cpp:GetServiceHandle:183: called service=APT:S -> session=219
+[   0.823342] Service.APT <Debug> core/hle/service/apt/apt.cpp:Initialize:144: called app_id=0X00000300, attributes=0X00000000
+[   0.823352] Service.APT <Debug> core/hle/service/apt/applet_manager.cpp:Initialize:410: Initializing applet with ID 300 and attributes 00000000.
+[   0.823353] Service.APT <Debug> core/hle/service/apt/applet_manager.cpp:Enable:451: Registering applet with attributes 00000000.
+[   0.823356] Service.APT <Debug> core/hle/service/apt/applet_manager.cpp:CancelAndSendParameter:265: Sending parameter from 000 to 300 with signal 00000001 and size 00000000
+[   0.825505] Kernel <Debug> core/hle/kernel/process.cpp:AllocateThreadLocalStorage:505: Allocating TLS in existing page slot 0
+[   0.825660] Service.SRV <Debug> core/hle/service/sm/srv.cpp:GetServiceHandle:183: called service=APT:S -> session=222
+[   0.826150] Service.APT <Debug> core/hle/service/apt/apt.cpp:Enable:396: called attributes=0X00000000
+[   0.826161] Service.APT <Debug> core/hle/service/apt/applet_manager.cpp:Enable:451: Registering applet with attributes 00000000.
+[   0.826301] Service.SRV <Debug> core/hle/service/sm/srv.cpp:GetServiceHandle:183: called service=APT:S -> session=224
+[   0.826318] Service.APT <Debug> core/hle/service/apt/apt.cpp:GlanceParameter:542: called app_id=0X00000300, buffer_size=0X00001000
+[   0.826387] Service.SRV <Debug> core/hle/service/sm/srv.cpp:GetServiceHandle:183: called service=APT:S -> session=226
+[   0.826806] Service.APT <Warning> core/hle/service/apt/apt.cpp:NotifyToWait:366: (STUBBED) app_id=768
+[   0.827168] Service.SRV <Debug> core/hle/service/sm/srv.cpp:GetServiceHandle:183: called service=APT:S -> session=228
+[   0.827186] Service.APT <Debug> core/hle/service/apt/apt.cpp:ReceiveParameter:516: called app_id=0X00000300, buffer_size=0X00001000
+[   0.827188] Service.APT <Debug> core/hle/service/apt/applet_manager.cpp:ReceiveParameter:349: Received parameter from 000 to 300 with signal 00000001 and size 00000000
+[   0.827639] Service.SRV <Debug> core/hle/service/sm/srv.cpp:GetServiceHandle:183: called service=ptm:sysm -> session=230
+[   0.827766] Service <Error> core/hle/service/service.cpp:ReportUnimplementedFunction:170: unknown / unimplemented function 'ConfigureNew3DSCPU': port='ptm:sysm' cmd_buf={[0]=0x8180040 (0x0818, 1, 0), [1]=0x0}
+[   0.828065] Service.SRV <Debug> core/hle/service/sm/srv.cpp:GetServiceHandle:183: called service=APT:S -> session=232
+[   0.828084] Service.APT <Warning> core/hle/service/apt/apt.cpp:AppletUtility:739: (STUBBED) called command=0X00000007, input_size=0X00000004, output_size=0X00000001
+[   0.828206] Service.SRV <Debug> core/hle/service/sm/srv.cpp:GetServiceHandle:183: called service=APT:S -> session=234
+[   0.828222] Service.APT <Warning> core/hle/service/apt/apt.cpp:AppletUtility:739: (STUBBED) called command=0X00000004, input_size=0X00000001, output_size=0X00000001
+[   0.828447] Service.SRV <Debug> core/hle/service/sm/srv.cpp:GetServiceHandle:183: called service=hid:USER -> session=236
+[   0.829001] HW.Memory <Debug> core/memory.cpp:MapPages:514: Mapping 0x762b96000010 onto 10000000-10001000
+[   0.829012] HW.Memory <Debug> core/memory.cpp:MapPages:514: Mapping 0x762b96000010 onto 10000000-10001000
+[   0.829124] Service.SRV <Debug> core/hle/service/sm/srv.cpp:GetServiceHandle:183: called service=APT:S -> session=238
+[   0.829140] Service.APT <Debug> core/hle/service/apt/apt.cpp:CheckNew3DS:1515: called
+[   0.829142] Service.PTM <Debug> core/hle/service/ptm/ptm.cpp:CheckNew3DS:124: called isNew3DS = 0x00000001
+[   0.829336] Service.SRV <Debug> core/hle/service/sm/srv.cpp:GetServiceHandle:183: called service=ir:rst -> session=240
+[   0.829492] Service.IR <Debug> core/hle/service/ir/ir_rst.cpp:Initialize:169: called. update_period=10, raw_c_stick=false
+[   0.829556] HW.Memory <Debug> core/memory.cpp:MapPages:514: Mapping 0x762b96001010 onto 10001000-10002000
+[   0.829565] HW.Memory <Debug> core/memory.cpp:MapPages:514: Mapping 0x762b96001010 onto 10001000-10002000
+[   0.829668] Service.SRV <Debug> core/hle/service/sm/srv.cpp:GetServiceHandle:183: called service=fs:USER -> session=242
+[   0.830154] Service.FS <Debug> core/hle/service/fs/fs_user.cpp:OpenArchive:685: archive_id=0x00000009 archive_path=[Empty]
+[   0.830180] Frontend <Debug> core/hle/service/hid/hid.cpp:LoadInputDevices:118: Loading input devices
+[   0.830233] Common <Debug> common/param_package.cpp:Get:75: key up_left not found
+[   0.830242] Common <Debug> common/param_package.cpp:Get:75: key up_right not found
+[   0.830245] Common <Debug> common/param_package.cpp:Get:75: key down_left not found
+[   0.830247] Common <Debug> common/param_package.cpp:Get:75: key down_right not found
+[   0.832355] Service.SRV <Debug> core/hle/service/sm/srv.cpp:GetServiceHandle:183: called service=ptm:sysm -> session=245
+[   0.832440] Service <Error> core/hle/service/service.cpp:ReportUnimplementedFunction:170: unknown / unimplemented function 'ConfigureNew3DSCPU': port='ptm:sysm' cmd_buf={[0]=0x8180040 (0x0818, 1, 0), [1]=0x3}
+[   0.832928] Service.FS <Debug> core/hle/service/fs/fs_user.cpp:OpenFileDirectly:156: archive_id=0x00000003 archive_path=[Empty] file_path=[Binary: 000000000000000000000000], mode=1 attributes=0
+[   0.832963] Service.FS <Error> ./core/file_sys/archive_backend.h:GetOpenDelayNs:221: Delay generator was not initalized. Using default

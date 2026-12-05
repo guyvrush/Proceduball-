@@ -1,0 +1,11 @@
+/home/runner/.local/share/azahar-emu/log/azahar_log.txt
+/home/runner/.local/share/azahar-emu/log/azahar_log.old.txt
+/home/runner/.local/share/azahar-emu/shaders/vulkan/transferable/0000000000000000_pl.vkch
+/home/runner/.local/share/azahar-emu/shaders/vulkan/transferable/0000000000000000_vs.vkch
+/home/runner/.local/share/azahar-emu/shaders/vulkan/transferable/0000000000000000_gs.vkch
+/home/runner/.local/share/azahar-emu/shaders/vulkan/transferable/0000000000000000_fs.vkch
+/home/runner/.local/share/azahar-emu/shaders/vulkan/pipeline/0000000000000000-100050.bin
+/home/runner/.local/share/azahar-emu/sysdata/play_time.bin
+/home/runner/.local/share/azahar-emu/sysdata/mac.txt
+/home/runner/.local/share/azahar-emu/sysdata/mcu.dat
+/home/runner/.config/azahar-emu/qt-config.ini
